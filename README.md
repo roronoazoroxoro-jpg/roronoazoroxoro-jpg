@@ -4,7 +4,7 @@
 
 ### Throughout Heaven and Earth... I alone am coding
 
-<img src="assets/gojo.gif" width="520" alt="Gojo Satoru - Jujutsu Kaisen"/>
+<img src="assets/gojo.gif" width="720" alt="Gojo Satoru - Jujutsu Kaisen"/>
 
 [![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=26&duration=3500&pause=900&color=7DD3FC&center=true&vCenter=true&width=680&lines=Hola%2C+soy+Valent%C3%ADn+%F0%9F%91%8B;Programador+Junior;Me+gusta+la+tecnolog%C3%ADa;Stack+full+%C2%B7+apps+%C2%B7+sistemas;Domain+Expansion%3A+Debug+Mode)](https://git.io/typing-svg)
 
